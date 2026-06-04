@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Gabriel</h1>
 <h3 align="center">A frontend developer from Belgium</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=tardigab" alt="tardigab" /></a> </p>
-
 - 🔭 I’m currently working on [Reins](https://reins.manciu.be)
 
 - 🌱 I’m currently learning **VueJS and Nuxt**
