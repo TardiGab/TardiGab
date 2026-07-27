@@ -14,7 +14,7 @@
 
 ###
 
-🔭 I’m currently working on [Reins](https://reins.manciu.be), a World of Warcraft mount tracker<br>👨‍💻 All of my projects are available at [gabriel-manciu.be](https://gabriel-manciu.be)<br>⛏️ Dwarves are cool
+🔭 I’m currently working on [Reins](https://reins.manciu.be), a World of Warcraft mount tracker made with Nuxt<br>👨‍💻 All of my projects are available at [gabriel-manciu.be](https://gabriel-manciu.be)<br>⛏️ Dwarves are cool
 
 ###
 
